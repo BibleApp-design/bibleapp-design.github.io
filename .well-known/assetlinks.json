@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.bibleapp_design.twa",
+    "sha256_cert_fingerprints": ["62:55:76:C8:C2:9E:4A:C2:68:B9:75:39:8F:40:41:6A:84:4D:BB:EC:9E:D7:90:96:5C:29:EC:41:A2:05:F4:31"]
+  }
+}]

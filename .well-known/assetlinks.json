@@ -3,6 +3,6 @@
   "target": {
     "namespace": "android_app",
     "package_name": "io.github.bibleapp_design.twa",
-    "sha256_cert_fingerprints": ["A2:2F:AD:3D:D1:EC:11:92:E7:04:AC:B8:82:64:6C:8C:F1:FD:50:9B:E8:CC:CC:78:D3:CF:D1:99:10:90:44:FD"]
+    "sha256_cert_fingerprints": ["79:DD:9D:41:BC:74:69:F4:92:E8:9A:41:13:45:8B:D0:86:1F:C8:4E:D4:8E:83:BF:C4:9D:AA:98:D7:D2:57:11"]
   }
 }]

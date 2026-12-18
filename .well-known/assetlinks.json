@@ -1,8 +1,8 @@
 [{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "io.github.bibleapp_design.twa",
-    "sha256_cert_fingerprints": ["79:DD:9D:41:BC:74:69:F4:92:E8:9A:41:13:45:8B:D0:86:1F:C8:4E:D4:8E:83:BF:C4:9D:AA:98:D7:D2:57:11"]
-  }
-}]
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.agiosapp.twa",
+        "sha256_cert_fingerprints": ["72:B9:F0:07:C6:33:CF:11:62:91:91:96:5E:46:55:5C:A2:6B:BA:F2:A8:A7:80:FC:43:71:82:F6:6D:EF:73:47"]
+      }
+    }]
